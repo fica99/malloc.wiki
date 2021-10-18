@@ -42,4 +42,40 @@ void *realloc(void *ptr, size_t size);
 ```
 
 * The malloc() function allocates "size" bytes of memory and returns a pointer to the allocated memory.
-*  The realloc() function tries to change the size of the allocation pointed to by "ptr" to "size", and returns "ptr". If there is not enough room to enlarge the memory allocation pointed to by ptr, realloc() creates a new allocation, copies as much of the old data pointed to by "ptr" as will fit to the new allocation, frees the old allocation, and returns a pointer to the allocated memory
+*  The realloc() function tries to change the size of the allocation pointed to by "ptr" to "size", and returns "ptr". If there is not enough room to enlarge the memory allocation pointed to by ptr, realloc() creates a new allocation, copies as much of the old data pointed to by "ptr" as will fit to the new allocation, frees the old allocation, and returns a pointer to the allocated memory.
+* La free() function deallocates the memory allocation pointed to by "ptr". If "ptr" is a NULL pointer, no operation is performed.
+* If there is an error, the malloc() et realloc() functions return a NULL pointer.
+* You must use the mmap(2) and munmap(2) syscall to claim and return the memory zones to the system.
+* You must manage your own memory allocations for the internal functioning of your project without using the libc malloc function.
+* With performance in mind, you must limit the number of calls to mmap(), but also to munmap(). You have to "pre-allocate" some memory zones to store your "small" and "medium" malloc.
+* The size of these zones must be a multiple of getpagesize().
+* Each zone must contain at least 100 allocations.
+    * "TINY" mallocs, from 1 to n bytes, will be stored in N bytes big zones.
+    * "SMALL" mallocs, from (n+1) to m bytes, will be stored in M bytes big zones.
+    * "LARGE" mallocs, fron (m+1) bytes and more, will be stored out of zone, which simply means with mmap(), they will be in a zone on their own.
+* It’s up to you to define the size of n, m, N and M so that you find a good compromise between speed (saving on system recall) and saving memory.
+
+You also must write a function that allows visual on the state of the allocated memory zones. It needs to be prototyped as follows:
+```
+void show_alloc_mem();
+```
+The visual will be formatted by increasing addresses such as:
+```
+TINY : 0xA0000
+0xA0020 - 0xA004A : 42 bytes
+0xA006A - 0xA00BE : 84 bytes
+SMALL : 0xAD000
+0xAD020 - 0xADEAD : 3725 bytes
+LARGE : 0xB0000
+0xB0020 - 0xBBEEF : 48847 bytes
+Total : 52698 bytes
+```
+
+## Bonus part
+
+Here are couple of bonus ideas:
+* Manage the malloc debug environment variables. You can imitate those from malloc system or invent your own.
+* Create a show_alloc_mem_ex() function that displays more details, for example, a history of allocations, or an hexa dump of the allocated zones.
+* "Defragment" the freed memory.
+* Manage the use of your malloc in a multi-threaded program (so to be "thread safe" using the pthread lib).
+
