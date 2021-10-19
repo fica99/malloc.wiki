@@ -1,6 +1,6 @@
-Welcome to the malloc wiki!
+## Welcome to the malloc wiki!
 
-Everything I needed to solve the problem, I found in the articles below
+Everything I needed to solve the problem, I found in the articles below.
 
 ## Resources
 
