@@ -1,1 +1,0 @@
-[Subject description](https://github.com/fica99/malloc/wiki/Subject)
