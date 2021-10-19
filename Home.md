@@ -1,1 +1,20 @@
 Welcome to the malloc wiki!
+
+## Resources
+
+### malloc
+
+* [How to create your own malloc library](https://medium.com/a-42-journey/how-to-create-your-own-malloc-library-b86fedd39b96)
+* [The GNU Allocator](https://www.gnu.org/software/libc/manual/html_node/The-GNU-Allocator.html)
+* [Implementing malloc and free](https://medium.com/@andrestc/implementing-malloc-and-free-ba7e7704a473)
+* [Overview of Malloc](https://sourceware.org/glibc/wiki/MallocInternals)
+* [What are the first fit, next fit and best fit algorithms for memory management?](https://www.quora.com/With-the-help-of-the-examples-that-you-also-provide-what-are-the-first-fit-next-fit-and-best-fit-algorithms-for-memory-management/answer/Varun-Agrawal-1)
+* [Writing my own malloc](https://www.youtube.com/watch?v=sZ8GJ1TiMdk)
+* [How processes get more memory. (mmap, brk)](https://www.youtube.com/watch?v=XV5sRaSVtXQ)
+* [How to Map Files into Memory in C (mmap, memory mapped file io)](https://www.youtube.com/watch?v=m7E9piHcfr4)
+
+### dynamic libraries
+
+* [Static Libraries vs. Dynamic Libraries](https://medium.com/@StueyGK/static-libraries-vs-dynamic-libraries-af78f0b5f1e4)
+* [How can I link a static library to a dynamic library?](https://blog.ramdoot.in/how-can-i-link-a-static-library-to-a-dynamic-library-e1f25c8095ef)
+* [Building And Using Static And Shared "C" Libraries](https://docencia.ac.upc.edu/FIB/USO/Bibliografia/unix-c-libraries.html)
