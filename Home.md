@@ -14,8 +14,9 @@ Everything I needed to solve the problem, I found in the articles below.
 * [Writing my own malloc](https://www.youtube.com/watch?v=sZ8GJ1TiMdk)
 * [How processes get more memory. (mmap, brk)](https://www.youtube.com/watch?v=XV5sRaSVtXQ)
 * [How to Map Files into Memory in C (mmap, memory mapped file io)](https://www.youtube.com/watch?v=m7E9piHcfr4)
+* [Memory Allocators](https://opensourcelibs.com/lib/memory-allocators)
 
-### dynamic libraries
+### Dynamic libraries
 
 * [Static Libraries vs. Dynamic Libraries](https://medium.com/@StueyGK/static-libraries-vs-dynamic-libraries-af78f0b5f1e4)
 * [How can I link a static library to a dynamic library?](https://blog.ramdoot.in/how-can-i-link-a-static-library-to-a-dynamic-library-e1f25c8095ef)
