@@ -5,7 +5,7 @@ Everything I needed to solve the problem, I found in the articles below.
 ## Resources
 
 ### malloc
-
+* [Understanding glibc malloc](https://sploitfun.wordpress.com/2015/02/10/understanding-glibc-malloc/)
 * [How to create your own malloc library](https://medium.com/a-42-journey/how-to-create-your-own-malloc-library-b86fedd39b96)
 * [The GNU Allocator](https://www.gnu.org/software/libc/manual/html_node/The-GNU-Allocator.html)
 * [Implementing malloc and free](https://medium.com/@andrestc/implementing-malloc-and-free-ba7e7704a473)
