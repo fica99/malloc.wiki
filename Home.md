@@ -5,6 +5,8 @@ Everything I needed to solve the problem, I found in the articles below.
 ## Resources
 
 ### malloc
+
+* [Syscalls used by malloc.](https://sploitfun.wordpress.com/2015/02/11/syscalls-used-by-malloc/)
 * [Understanding glibc malloc](https://sploitfun.wordpress.com/2015/02/10/understanding-glibc-malloc/)
 * [How to create your own malloc library](https://medium.com/a-42-journey/how-to-create-your-own-malloc-library-b86fedd39b96)
 * [The GNU Allocator](https://www.gnu.org/software/libc/manual/html_node/The-GNU-Allocator.html)
