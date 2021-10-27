@@ -19,6 +19,7 @@ Everything I needed to solve the problem, I found in the articles below.
 * [Memory Allocators](https://opensourcelibs.com/lib/memory-allocators)
 * [Управление памятью: Взгляд изнутри](https://habr.com/ru/post/270009/)
 * [Базовая реализация Malloc](https://russianblogs.com/article/13071525416/)
+* [Syscalls used by malloc.](https://sploitfun.wordpress.com/2015/02/11/syscalls-used-by-malloc/)
 
 ### Dynamic libraries
 
