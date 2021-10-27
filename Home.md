@@ -17,6 +17,8 @@ Everything I needed to solve the problem, I found in the articles below.
 * [How processes get more memory. (mmap, brk)](https://www.youtube.com/watch?v=XV5sRaSVtXQ)
 * [How to Map Files into Memory in C (mmap, memory mapped file io)](https://www.youtube.com/watch?v=m7E9piHcfr4)
 * [Memory Allocators](https://opensourcelibs.com/lib/memory-allocators)
+* [Управление памятью: Взгляд изнутри](https://habr.com/ru/post/270009/)
+* [Базовая реализация Malloc](https://russianblogs.com/article/13071525416/)
 
 ### Dynamic libraries
 
