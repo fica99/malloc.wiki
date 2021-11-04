@@ -26,3 +26,4 @@ Everything I needed to solve the problem, I found in the articles below.
 * [Static Libraries vs. Dynamic Libraries](https://medium.com/@StueyGK/static-libraries-vs-dynamic-libraries-af78f0b5f1e4)
 * [How can I link a static library to a dynamic library?](https://blog.ramdoot.in/how-can-i-link-a-static-library-to-a-dynamic-library-e1f25c8095ef)
 * [Building And Using Static And Shared "C" Libraries](https://docencia.ac.upc.edu/FIB/USO/Bibliografia/unix-c-libraries.html)
+* [В поисках LD_PRELOAD](https://habr.com/ru/post/479858/)
