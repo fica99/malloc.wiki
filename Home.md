@@ -20,6 +20,7 @@ Everything I needed to solve the problem, I found in articles below.
 * [Управление памятью: Взгляд изнутри](https://habr.com/ru/post/270009/)
 * [Базовая реализация Malloc](https://russianblogs.com/article/13071525416/)
 * [Syscalls used by malloc.](https://sploitfun.wordpress.com/2015/02/11/syscalls-used-by-malloc/)
+* [Implementing Malloc: First-fit Free List](https://embeddedartistry.com/blog/2017/02/15/implementing-malloc-first-fit-free-list/)
 
 ### Dynamic libraries
 
